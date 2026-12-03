@@ -1,0 +1,4 @@
+﻿Model,CV_AUC,CV_Std,Test_AUC,Test_PR_AUC
+Lojistik Regresyon,0.8292,0.0078,0.8477,0.6301
+Random Forest,0.8573,0.0066,0.8695,0.7105
+Gradient Boosting,0.8591,0.0075,0.8751,0.7246
